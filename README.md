@@ -1,50 +1,32 @@
-# Welcome to your Expo app 👋
+# Pomodoro Timer
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Um timer Pomodoro simples, implementado em JavaScript e React Native, para ajudar na gestão de tempo e produtividade. Permite controlar sessões de trabalho e pausas com uma interface visual clara e intuitiva.
 
-## Get started
 
-1. Install dependencies
+# Funcionalidades:
 
-   ```bash
-   npm install
-   ```
+1. Timer de trabalho e pausas (curta e longa).
+2. Início, pausa e reset do timer.
+3. Configuração fácil da duração das sessões.
+4. Interface simples e intuitiva para web.
 
-2. Start the app
+# Como usar
 
-   ```bash
-   npx expo start
-   ```
+1. Abra o projeto no seu ambiente React Native (Expo ou React Native CLI).
 
-In the output, you'll find options to open the app in a
+2. Execute o projeto no emulador ou dispositivo físico:
+npm install
+npm start
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Clique em Iniciar para começar o timer.
+Clique em Pausar para interromper temporariamente.
+Clique em Reset para reiniciar o timer.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+# Estrutura do projeto
+fokus/
+│
+├─ App.js          # Arquivo principal do React Native
+├─ components/     # Componentes do timer
+└─ package.json    # Dependências e scripts do projeto
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# Thales Costa 
